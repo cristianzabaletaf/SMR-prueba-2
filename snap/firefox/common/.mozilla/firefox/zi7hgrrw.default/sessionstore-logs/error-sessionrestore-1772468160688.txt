@@ -1,0 +1,1 @@
+1772468162568	SessionStore	ERROR	NotReadableError when reading session file: clean: NotReadableError: Could not read `/home/cristian/snap/firefox/common/.mozilla/firefox/zi7hgrrw.default/sessionstore.jsonlz4': could not decompress file: buffer is too small (NS_ERROR_FILE_CORRUPTED) No traceback available

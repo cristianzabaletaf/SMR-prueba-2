@@ -1,0 +1,1 @@
+{"time_last_update":1772468551,"weights":{"frec":0.7,"rece":0.3},"init_weights":{"frec":0.7,"rece":0.3},"norms":{"rece":{"beta":0.001,"mean":2.0149439402172504,"var":1.0672058395705488},"frec":{"beta":0.001,"mean":20740.147826099976,"var":7.022682542208804}},"score_map":{"wjKHoouvuaBt":{"frec":18.43454301244549,"rece":5.649558036947043,"final":14.599047519795956}}}

@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0"
+      xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks"
+      xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info"
+>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-43-20.png" added="2026-02-27T14:09:20.091491Z" modified="2026-03-02T16:17:34.017029Z" visited="2026-02-27T14:09:20.091491Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:17:34.011431Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:17:34.017028Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-44-45.png" added="2026-02-27T14:09:20.091500Z" modified="2026-02-27T14:09:20.102757Z" visited="2026-02-27T14:09:20.091500Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T14:09:20.091502Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T14:09:20.102756Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-45-14.png" added="2026-02-27T14:09:20.091506Z" modified="2026-02-27T14:09:20.102762Z" visited="2026-02-27T14:09:20.091506Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T14:09:20.091507Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T14:09:20.102761Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-45-34.png" added="2026-02-27T14:09:20.091510Z" modified="2026-02-27T14:09:20.102770Z" visited="2026-02-27T14:09:20.091510Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T14:09:20.091511Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T14:09:20.102769Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-46-05.png" added="2026-02-27T14:09:20.091514Z" modified="2026-03-02T16:18:58.992374Z" visited="2026-02-27T14:09:20.091514Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T14:09:20.091515Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T14:09:20.102765Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:18:58.588655Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:18:58.992373Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-02-27%2014-46-25.png" added="2026-02-27T14:09:20.091517Z" modified="2026-03-02T16:18:46.459213Z" visited="2026-02-27T14:09:20.091517Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-02-27T14:09:20.091518Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-02-27T14:09:20.102773Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:18:46.071908Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:18:46.459212Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2016-51-46.png" added="2026-03-02T15:51:46.497160Z" modified="2026-03-02T15:56:17.324739Z" visited="2026-03-02T15:51:46.497161Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T15:51:46.497161Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T15:56:17.321375Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T15:56:17.324737Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2016-54-11.png" added="2026-03-02T15:54:11.753850Z" modified="2026-03-02T15:56:17.324744Z" visited="2026-03-02T15:54:11.753851Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T15:54:11.753851Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T15:56:17.321378Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T15:56:17.324744Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2016-54-28.png" added="2026-03-02T15:54:28.410210Z" modified="2026-03-02T16:23:40.223209Z" visited="2026-03-02T15:54:28.410211Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T15:54:28.410211Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211939Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223208Z" count="2"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:19:03.961928Z" count="2"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:19:04.373639Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-08-08.png" added="2026-03-02T16:08:08.131709Z" modified="2026-03-02T16:23:40.223204Z" visited="2026-03-02T16:08:08.131710Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:08:08.131710Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211935Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223203Z" count="2"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:18:19.728063Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:18:20.278128Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-14-14.png" added="2026-03-02T16:14:14.809432Z" modified="2026-03-02T16:23:40.223200Z" visited="2026-03-02T16:14:14.809432Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:14:14.809432Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211932Z" count="2"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223198Z" count="2"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:18:23.271445Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:18:23.621855Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-15-07.png" added="2026-03-02T16:15:07.693614Z" modified="2026-03-02T16:18:27.825123Z" visited="2026-03-02T16:15:07.693615Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-zerosize"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:15:07.693615Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:17:34.011424Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:17:34.017014Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;gnome-text-editor %U&apos;" modified="2026-03-02T16:18:27.825120Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-20-26.png" added="2026-03-02T16:20:26.039426Z" modified="2026-03-02T16:23:40.223195Z" visited="2026-03-02T16:20:26.039426Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:20:26.039426Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211929Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223194Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-21-39.png" added="2026-03-02T16:21:39.891954Z" modified="2026-03-02T16:23:40.223189Z" visited="2026-03-02T16:21:39.891955Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:21:39.891955Z" count="1"/>
+          <bookmark:application name="org.gnome.Nautilus" exec="&apos;eog %U&apos;" modified="2026-03-02T16:22:19.712557Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-02T16:22:20.110579Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211926Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223189Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-02%2017-22-04.png" added="2026-03-02T16:22:04.304709Z" modified="2026-03-02T16:23:40.223183Z" visited="2026-03-02T16:22:04.304710Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:22:04.304710Z" count="1"/>
+          <bookmark:application name="snap.firefox" exec="&apos;gio open %u&apos;" modified="2026-03-02T16:23:40.211915Z" count="1"/>
+          <bookmark:application name="xdg-desktop-portal-gnome" exec="&apos;xdg-desktop-portal-gnome %u&apos;" modified="2026-03-02T16:23:40.223181Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
