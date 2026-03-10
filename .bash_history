@@ -35,3 +35,19 @@ chmod +x limpiar_temporales.sh
 git clone
 sudo apt install git
 git clone
+sudo apt update
+apt list --upgradable
+sudo apt install build-essential dkms linux-headers-$(uname -r)
+sudo mount /dev/cdrom /mnt
+sudo /mnt/VBoxLinuxAdditions.run
+lsmod
+grep vboxguest
+sudo VBoxClient --clipboard
+sudo apt update
+sudo apt install virtualbox-guest-dkms virtualbox-guest-x11 virtualbox-guest-utils
+sudo apt update
+sudo apt install virtualbox-guest-utils virtualbox-guest-x11
+sudo reboot
+clear
+ls
+sudo reboot

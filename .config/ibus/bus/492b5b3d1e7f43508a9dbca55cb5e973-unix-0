@@ -3,5 +3,5 @@
 # ibus session bus with the below address.
 # If the IBUS_ADDRESS environment variable is set, it will
 # be used rather than this file.
-IBUS_ADDRESS=unix:path=/home/cristian/.cache/ibus/dbus-E5Y1Avpx,guid=bcc247db7c1270ded5ea6be969b02b97
-IBUS_DAEMON_PID=1893
+IBUS_ADDRESS=unix:path=/home/cristian/.cache/ibus/dbus-26a5QGNu,guid=b016328dfb0d6906c8101a2469b05c42
+IBUS_DAEMON_PID=2126
