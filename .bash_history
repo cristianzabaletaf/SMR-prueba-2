@@ -51,3 +51,86 @@ sudo reboot
 clear
 ls
 sudo reboot
+echo "# Practica-SMR" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/Practica-SMR.git
+git push -u origin main
+echo "# Practica-SMR" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/Practica-SMR.git
+git push -u origin main
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/Practica-SMR.git
+git push -u origin main
+nano .gitignore
+git rm -r --cached .
+git add .
+git commit -m "Limpieza de archivos innecesarios"
+git push origin main
+git status
+echo "# SMR-prueba-2" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/SMR-prueba-2.git
+git push -u origin main
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/SMR-prueba-2.git
+git push -u origin main
+echo "# SMR-prueba-2" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/cristianzabaletaf/SMR-prueba-2.git
+git push -u origin main
+shh-keygen -t ed25519 -C "cristian-zf@hotmail.com"
+ssh-keygen -t ed25519 -C "cristian-zf@hotmail.com"
+cat ~/.ssh/id_ed25519.pub
+git remote set-url origin git@github.com:cristianzabaletaf/Practica-SMR.git
+git remote -v
+git push
+echo "# SMR-prueba-2" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin git@github.com:cristianzabaletaf/SMR-prueba-2.git
+git push -u origin main
+mkdir SMR-prueba-2
+cd SMR-prueba-2
+git init
+echo "#Segunda prueba" > README.md
+git add README.md
+git commit -m "primer commit del segundo repo"
+git remote add origin git@github.com:cristianzabaletaf/SMR-prueba-2.git
+git push -u origin main
+echo "#mi segunda prueba SMR" >README.md
+git add README.md
+git commit -m "primer commit real"
+git push -u origin main
+git branch -M main
+git push -u origin main
+ls
+cd
+ls
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+apt
+sudo apt update && sudo apt install curl -y
+curl --version
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"
+sudo apt update && sudo apt install zsh -y
+sh -c "$(curl -fsSL https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh)"

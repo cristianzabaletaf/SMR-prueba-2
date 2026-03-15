@@ -208,4 +208,18 @@
       </metadata>
     </info>
   </bookmark>
+  <bookmark href="file:///home/cristian/Im%C3%A1genes/Capturas%20de%20pantalla/Captura%20desde%202026-03-15%2018-15-49.png" added="2026-03-15T17:15:49.464919Z" modified="2026-03-15T17:15:51.753949Z" visited="2026-03-15T17:15:49.464919Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="image/png"/>
+        <bookmark:groups>
+          <bookmark:group>Graphics</bookmark:group>
+        </bookmark:groups>
+        <bookmark:applications>
+          <bookmark:application name="gnome-shell" exec="&apos;gio open %u&apos;" modified="2026-03-15T17:15:49.464920Z" count="1"/>
+          <bookmark:application name="Image Viewer" exec="&apos;eog %u&apos;" modified="2026-03-15T17:15:51.753947Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
 </xbel>
